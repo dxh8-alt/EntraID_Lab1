@@ -1,4 +1,4 @@
-# EntraID_Lab1
+# EntraID_Labs
 Microsoft Entra ID Lab - Identity Management Practice
 A hands-on lab exercise focused on user creation, Administrative Units, and role-based access control (RBAC) in Microsoft Entra ID (formerly Azure Active Directory).
 
